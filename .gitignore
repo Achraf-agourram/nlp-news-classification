@@ -31,13 +31,14 @@ data/raw/*
 data/processed/*
 data/splits/*
 
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/splits/.gitkeep
+
 artifacts/models/*
 artifacts/tokenizers/*
 artifacts/results/*
 
-!data/raw/.gitkeep
-!data/processed/.gitkeep
-!data/splits/.gitkeep
 !artifacts/models/.gitkeep
 !artifacts/tokenizers/.gitkeep
 !artifacts/results/.gitkeep
@@ -46,7 +47,6 @@ artifacts/results/*
 *.keras
 *.ckpt
 *.weights.h5
-
 *.pt
 *.pth
 
