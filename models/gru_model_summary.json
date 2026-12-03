@@ -1,0 +1,5 @@
+{
+  "model_type": "GRU",
+  "test_loss": 1.3863606452941895,
+  "test_accuracy": 0.25
+}

@@ -1,0 +1,5 @@
+{
+  "model_type": "LSTM",
+  "test_loss": 1.386350154876709,
+  "test_accuracy": 0.25
+}

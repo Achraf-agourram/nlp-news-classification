@@ -1,0 +1,14 @@
+{
+  "model_type": "SimpleRNN",
+  "vocab_size": 10000,
+  "embedding_dim": 64,
+  "max_length": 200,
+  "rnn_units": 64,
+  "dropout_rate": 0.5,
+  "optimizer": "adam",
+  "loss": "sparse_categorical_crossentropy",
+  "batch_size": 32,
+  "epochs_trained": 5,
+  "test_loss": 1.386506199836731,
+  "test_accuracy": 0.25539472699165344
+}
